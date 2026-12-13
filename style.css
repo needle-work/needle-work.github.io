@@ -308,11 +308,9 @@ html,body,button,input,select,textarea,video,svg,svg text,.fail-viewer{font-fami
 .behavior-row .chart .sub{text-align:center;font-size:15px;margin:0 0 6px;color:var(--slate-dk)}
 @media(max-width:860px){.chart-row.two.behavior-row{grid-template-columns:1fr}}
 
-/* key-insight callout in the method colour family (writing/colors.tex): tint and outline customblueLt2, bar customblue,
-   bulb customblueDk1. Amber is DP's colour on this site, so it is not used here. */
+/* key-insight callout in the method colour family (writing/colors.tex): tint and outline customblueLt2, bar customblue.
+   Amber is DP's colour on this site, so it is not used here. */
 .question p.insight{background:rgba(153,172,207,.16);border:1px solid rgba(153,172,207,.6);border-left:4px solid var(--blue);border-radius:8px;padding:14px 18px 14px 16px;margin-top:14px}
-.insight .bulb{width:22px;height:22px;vertical-align:-4px;margin-right:7px;fill:none;stroke:var(--blue-dk);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 3px rgba(53,111,176,.35))}
-.insight .bulb .glass{fill:rgba(153,172,207,.55)}
 
 .link-pill{background:#fff;color:var(--blue-dk);border-color:var(--blue-lt);padding:9px 22px;font:16px/1.4 var(--serif);cursor:pointer}
 .link-pill:not(:disabled):hover{border-color:var(--blue-dk);background:#f3f6fa}
@@ -342,6 +340,7 @@ html,body,button,input,select,textarea,video,svg,svg text,.fail-viewer{font-fami
 .question-nav a{color:var(--blue-dk);text-decoration:none}
 .question-nav a:hover,.question-nav a:focus{text-decoration:underline}
 .question-nav .subnav{padding-left:12px;font-size:14px}
+.question-nav .nav-bulb{font-size:.85em;margin-left:.15em}
 @media(min-width:1200px){main{margin-left:200px}}
 @media(max-width:1199px){.question-nav{position:sticky;top:54px;left:auto;width:auto;max-height:50vh;margin:0;background:#fff;padding:8px 20px}.question-nav nav{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}.question-nav details:not([open]) nav{display:none}}
 .group-divider{text-align:center;padding:16px;margin:48px auto 0}

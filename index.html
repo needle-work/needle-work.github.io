@@ -11,7 +11,7 @@
       content="Paired real-robot evaluations, stitching animations, and simulation experiments for NEEDLE."
     />
     <link rel="icon" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="style.css?v=final-5" />
+    <link rel="stylesheet" href="style.css?v=final-6" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -21,11 +21,11 @@
       </div>
     </div>
     <aside class="question-nav review-nav" aria-label="Page contents"><details open><summary><span>Contents</span><span class="contents-current" aria-hidden="true"></span></summary><nav>
-      <a href="#teaser">Overview</a><a href="#method">Method</a><a class="subnav" href="#key-insight-1"><span aria-hidden="true">💡</span> Key Insight 1</a>
+      <a href="#teaser">Overview</a><a href="#method">Method <span class="nav-bulb" aria-hidden="true">💡</span></a>
       <a href="#real-robot">Real-robot results</a><a class="subnav" href="#q-success">Success and trials</a>
       <a href="#real-analysis">Real-robot analysis</a><a class="subnav" href="#q-time">Time and repeated motion</a>
       <a href="#simulation">Simulation results</a><a class="subnav" href="#dynamic-task">Dynamic task</a>
-      <a href="#simulation-analysis">Simulation analysis</a><a class="subnav" href="#data-quality">Data quality and quantity</a><a class="subnav" href="#key-insight-2"><span aria-hidden="true">💡</span> Key Insight 2</a><a class="subnav" href="#near-optimal">Near-optimal data</a><a class="subnav" href="#bridge-errors">Bridge errors</a><a class="subnav" href="#key-insight-3"><span aria-hidden="true">💡</span> Key Insight 3</a><a class="subnav" href="#completion-analysis">Completion time and recovery</a><a class="subnav" href="#key-insight-4"><span aria-hidden="true">💡</span> Key Insight 4</a>
+      <a href="#simulation-analysis">Simulation analysis</a><a class="subnav" href="#data-quality">Data quality and quantity <span class="nav-bulb" aria-hidden="true">💡</span></a><a class="subnav" href="#near-optimal">Near-optimal data</a><a class="subnav" href="#bridge-errors">Bridge errors <span class="nav-bulb" aria-hidden="true">💡</span></a><a class="subnav" href="#completion-analysis">Completion time and recovery <span class="nav-bulb" aria-hidden="true">💡</span></a>
       <a href="#stitching-breakdown">Stitching breakdown</a><a class="subnav" href="#verifier-analysis">Verification</a><a class="subnav" href="#bridge-composition">Composition</a>
       <a href="#ablations">Ablations</a><a href="#details">Evaluation details</a>
     </nav></details></aside>
@@ -165,21 +165,7 @@
               How should we best extract useful information from existing
               demonstrations for stitching?
             </h3>
-            <p class="insight" id="key-insight-1">
-              <svg
-                class="bulb"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path
-                  class="glass"
-                  d="M9 16.5c0-1.4-.6-2.3-1.6-3.4A5.6 5.6 0 0 1 6 9.2 6 6 0 0 1 18 9.2c0 1.5-.5 2.8-1.4 3.9-1 1.1-1.6 2-1.6 3.4z"
-                />
-                <path
-                  d="M9.5 19h5M10.5 21.5h3M12 16.5v-4.5M10.2 10.5 12 12l1.8-1.5"
-                /></svg
-              ><b>Key Insight 1.</b> Rather than learning a globally accurate
+            <p class="insight" id="key-insight-1"><strong><span aria-hidden="true">💡</span> Key Insight 1.</strong> Rather than learning a globally accurate
               dynamics model or task-value function and asking it to reason over
               long trajectories, NEEDLE reduces stitching in high-dimensional
               observation spaces to a series of short, locally supervised
