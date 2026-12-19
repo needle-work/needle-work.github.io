@@ -316,13 +316,13 @@ html,body,button,input,select,textarea,video,svg,svg text,.fail-viewer{font-fami
 .link-pill:not(:disabled):hover{border-color:var(--blue-dk);background:#f3f6fa}
 .link-pill:disabled{cursor:default;opacity:1}
 
-/* GitHub code link in the paper header. */
-.paper-header .code-link{gap:9px;background:var(--blue-dk);border-color:var(--blue-dk);color:#fff;font-weight:700;line-height:18px}
-.paper-header .code-link:hover{background:#003965;border-color:#003965;color:#fff}
-.paper-header .code-link:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-.code-link svg,.code-link span{display:block;height:18px;flex:none}
-.code-link svg{width:18px;fill:currentColor}
-.code-link span{line-height:18px}
+/* Paper, code and data links in the paper header. */
+.paper-header .paper-link{gap:9px;background:var(--blue-dk);border-color:var(--blue-dk);color:#fff;font-weight:700;line-height:18px}
+.paper-header .paper-link:hover{background:#003965;border-color:#003965;color:#fff}
+.paper-header .paper-link:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.paper-link svg,.paper-link span{display:block;height:18px;flex:none}
+.paper-link svg{width:18px;fill:currentColor}
+.paper-link span{line-height:18px}
 
 /* Layout for the new results and analyses. */
 .review-change{padding:0 24px 24px;margin:48px auto;color:var(--ink)}
