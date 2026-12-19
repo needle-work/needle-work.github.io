@@ -433,3 +433,10 @@ html,body,button,input,select,textarea,video,svg,svg text,.fail-viewer{font-fami
 .legend-compact span{flex:none;white-space:nowrap}
 .legend-compact span:first-child{margin-left:auto}
 .legend-compact span:last-child{margin-right:auto}
+
+/* Authors, affiliations and venue under the title; BibTeX block at the end of the page. */
+.paper-header .authors{margin:22px auto 0;font-size:20px;color:var(--ink)}
+.paper-header .affiliations{margin:4px auto 0;font-size:16px;color:var(--slate-dk)}
+.paper-header .venue{margin:10px auto 0;font-size:18px;font-weight:700;color:var(--blue-dk)}
+.paper-header .authors sup,.paper-header .affiliations sup{font-size:.65em}
+.bibtex{max-width:860px;margin:18px auto 0;padding:18px 20px;background:#f7f8fa;border:1px solid var(--line);border-radius:6px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink)}

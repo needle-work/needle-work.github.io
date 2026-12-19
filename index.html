@@ -11,7 +11,7 @@
       content="Paired real-robot evaluations, stitching animations, and simulation experiments for NEEDLE."
     />
     <link rel="icon" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="style.css?v=final-7" />
+    <link rel="stylesheet" href="style.css?v=final-8" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
       <a href="#simulation">Simulation results</a><a class="subnav" href="#dynamic-task">Dynamic task</a>
       <a href="#simulation-analysis">Simulation analysis</a><a class="subnav" href="#data-quality">Data quality and quantity <span class="nav-bulb" aria-hidden="true">💡</span></a><a class="subnav" href="#near-optimal">Near-optimal data</a><a class="subnav" href="#bridge-errors">Bridge errors <span class="nav-bulb" aria-hidden="true">💡</span></a><a class="subnav" href="#completion-analysis">Completion time and recovery <span class="nav-bulb" aria-hidden="true">💡</span></a>
       <a href="#stitching-breakdown">Stitching breakdown</a><a class="subnav" href="#verifier-analysis">Verification</a><a class="subnav" href="#bridge-composition">Composition</a>
-      <a href="#ablations">Ablations</a><a href="#details">Evaluation details</a>
+      <a href="#ablations">Ablations</a><a href="#details">Evaluation details</a><a href="#citation">Citation</a>
     </nav></details></aside>
     <main id="main">
       <header class="paper-header wrap" id="top">
@@ -35,6 +35,9 @@
           <span class="title-name">NEEDLEwork:</span> Offline Rewriting of Robot
           Data with Verified Local Stitches
         </h1>
+        <p class="authors">Juntao Ren<sup>1</sup>, Yifan Hou<sup>2</sup>, Shuran Song<sup>1</sup></p>
+        <p class="affiliations"><sup>1</sup>Stanford University&emsp;<sup>2</sup>NVIDIA</p>
+        <p class="venue">ICLR 2027</p>
         <p class="overview">
           <b>TL;DR:</b> NEEDLE adds short, verified action bridges between
           recorded observations, so a policy trained on imperfect demonstrations
@@ -1067,6 +1070,20 @@
               500 steps for Can and Square and 700 for Transport.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section id="citation" class="section">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2>Citation</h2>
+          </div>
+<pre class="bibtex"><code>@inproceedings{ren2027needlework,
+  title     = {{NEEDLEWORK}: Offline Rewriting of Robot Data with Verified Local Stitches},
+  author    = {Ren, Juntao and Hou, Yifan and Song, Shuran},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</code></pre>
         </div>
       </section>
     </main>
