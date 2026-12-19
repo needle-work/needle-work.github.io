@@ -1,9 +1,8 @@
-# Supplementary website
+# NEEDLEwork has moved
 
-This folder contains a static research supplementary website. Open `index.html` in a browser or serve this folder locally with:
+The NEEDLEwork project page is now at https://jren03.github.io/needlework/.
 
-```sh
-python3 -m http.server 8765
-```
-
-`index.html` contains the page content. `style.css` defines its layout and typography. `app.js` connects the interactive controls to the charts and media; `charts.js` provides the SVG chart components. `assets/data/` contains chart data, while `assets/figures/` and `assets/media/` contain the visual assets used by the page.
+This repository only keeps the old address, https://needle-work.github.io/, working: the paper
+and the announcement link to it, so leave this repository and account in place. Every page
+redirects to the same path on the new site (for example `/rebuttal/` goes to
+`/needlework/rebuttal/`). The site's earlier files are in this repository's git history.
